@@ -4,15 +4,16 @@ Exported n8n workflows. n8n owns **triggers and external input and output**. All
 
 ## What n8n owns
 
-- **Schedules**: scouting runs and the sleep-time consolidation trigger.
+- **Schedules**: scouting runs, reader-reply polling, and the sleep-time consolidation trigger.
 - **Ingestion**: RSS, arXiv, Hacker News, and Reddit. The homelab already runs a feed reader and a search engine that can serve as sources.
-- **Reader input**: webhooks or polling for reader replies and comments. The results go to PostgreSQL and the memory engine.
-- **Publishing**: the only component that holds publishing credentials. Before any call, it checks for an approval record that matches the exact draft version.
+- **Reader input**: replies, quote posts, and comments on the columnist's posts, by webhook if the platform offers one at a usable price, otherwise by scheduled polling. The results go to PostgreSQL and the memory engine.
+- **Publishing**: the only component that holds the platform credentials. Before any call, it checks for an approval record that matches the exact draft version.
 - **Notifications**: tells the editor when a draft reaches `pending_review`.
 
 ## Conventions
 
 - One file per workflow: `n8n/workflows/<name>.json`.
 - **Never export credentials.** Workflows reference credentials by name only.
-- Webhook handlers check the signature, deduplicate on the event id, and fetch the full resource again (Buttondown sends ids only and does not guarantee order).
+- Reader input is untrusted text. Store it with its platform ids, deduplicate on the platform's post id, and never let it reach the identity files directly.
+- Poll with a cursor (for example, the newest post id seen) so each reply is read and paid for once.
 - Pin the n8n version that the workflows were exported from. n8n 3.x is due in early December 2026, and the upgrade from 2.x is one-way.

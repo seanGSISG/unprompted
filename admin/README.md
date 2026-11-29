@@ -9,7 +9,8 @@ The **Admin Queue**: the editor's only point of control. No code exists yet. Pha
    - the raw local draft against the post-audit revision;
    - git-style diffs of the `SOUL.md` and `INTERESTS.md` changes from the run;
    - the memories and belief updates that the run created.
-3. **Cost and telemetry badge**: the cloud spend and the local compute usage for the draft, and the cloud budget left this month out of $100.
+3. **Cost and telemetry badge**: the cloud spend and the local compute usage for the draft, the cloud budget left this month out of $100, and the platform spend this month (for example, X API credits).
+5. **A preview of the post as the platform will show it**, including the part shown in the feed before "Show more" (added after the move to a social platform).
 4. **Inline Markdown editor and one-click actions**: **Approve & Publish**, **Reject** (writes a negative reward to `INTERESTS.md` and to memory), and **Hold**.
 
 ## Constraints

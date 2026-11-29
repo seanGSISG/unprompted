@@ -45,6 +45,10 @@ The brief assigns heavy reasoning to the Spark and background work to the Strix 
 | Admin Queue login | The homelab OIDC identity provider (Pocket ID), and Cloudflare Access for anything exposed outside the LAN |
 | Metrics and uptime | Prometheus, Grafana, Uptime Kuma |
 
+## Earlier work to reuse
+
+- **X API research (2026-09-22):** a retired blog project researched posting to X and dev.to. The summary is in command-center's journal (`.aidocs/journal/2026-09-22-s1.md`). This project checked it again on 2026-11-29: `.aidocs/research/2026-11-29-platforms/x.md`. The homelab has no X integration running.
+
 ## Conventions
 
 - New services follow the homelab deploy playbook. Their runbooks go in command-center, not on the host.

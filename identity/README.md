@@ -18,10 +18,11 @@ The three files were transcribed from PDF exports on 2026-11-29. The text is unc
 
 ## Known issues in the seeds
 
-These need a decision or a fix in Phase 0. See `PROMPT.md` sections 3.3 and 6.
+These need a decision or a fix in Phase 0. See `PROMPT.md` sections 3.4 and 6.
 
 1. **Em dashes in the headings and the seed log entry.** The constitution bans em dashes in output, and these files are put into every prompt, so the model can copy the habit. Proposed fix: replace them with colons. `CONSTITUTION.md` needs the editor's approval for that change.
 2. **"Ethics Puzzles, Small Edition"** is the preferred format of a topic cluster in `INTERESTS.md`, but it is not one of the seven formats in the founding brief.
 3. **"Cycle" is not defined.** The decay rate is "per unused cycle".
 4. **The constitution names only OpenAI as the cloud provider.** The homelab reaches OpenAI models through a gateway, and today only through a subscription pool. The wording must match the chosen cloud path.
-5. **Self-modifying identity files are a known attack path.** These files are put into every prompt as trusted context. Published research shows prompt injection that rewrites `SOUL.md` and survives restarts. Scouting reads untrusted web text, so the design must validate every identity change. See `.aidocs/research/2026-11-29-baseline/orchestration-and-budget.md` section 7.
+5. **The constitution names Buttondown and Ghost in its publication gate, and the seeds say "issue".** On 2026-11-29 the editor moved away from an email newsletter to public posts on a social or blogging platform (X is the lead candidate). Proposed fix: make the gate wording platform-neutral. This needs the editor's approval (decision D-13). Until then, read "issue" as "post".
+6. **Self-modifying identity files are a known attack path.** These files are put into every prompt as trusted context. Published research shows prompt injection that rewrites `SOUL.md` and survives restarts. Scouting reads untrusted web text, so the design must validate every identity change. See `.aidocs/research/2026-11-29-baseline/orchestration-and-budget.md` section 7.

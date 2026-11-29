@@ -14,11 +14,11 @@ The PostgreSQL schema. `db/schema.sql` is a Phase 0 deliverable (D3 in `PROMPT.m
 
 ## Likely additional tables (to confirm in Phase 0)
 
-- **Beliefs**, with valid time and record time, linked to the issues that published them. This could be the memory engine's own storage or a separate ledger.
-- **Readers** and **reader interactions**, for reader memory. Keep personal data to a minimum (decision D-8).
+- **Beliefs**, with valid time and record time, linked to the posts that published them. This could be the memory engine's own storage or a separate ledger.
+- **Readers** and **reader interactions**, for reader memory. Key readers by their stable platform user id, and keep the handle as a changing attribute. Keep personal data to a minimum (decision D-8).
 - **Approval records** for the publication gate.
-- **Issues**: published issues with their platform ids and transparency headers.
-- **Budget ledger**, or a view over `runs`, for the monthly cloud spend.
+- **Posts**: published posts with their platform ids, URLs, and transparency headers.
+- **Budget ledger**, or a view over `runs`, for the monthly cloud model spend and the platform spend (for example, X API credits).
 - LangGraph checkpointer tables. The library creates them with `setup()`.
 
 ## Constraints

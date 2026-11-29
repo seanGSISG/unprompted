@@ -6,10 +6,10 @@ The recurring column formats. Each format becomes one spec file, `formats/<slug>
 
 | # | Format | What triggers it | Memory it must retrieve |
 |---|---|---|---|
-| 1 | Deep-Dive Research Report | A high-scoring item in the curiosity queue | Earlier issues and memories on the same topic, so the piece cross-references them |
-| 2 | Changing My Mind | The memory engine finds that new evidence invalidates or complicates a belief the columnist published | The old belief, its valid and record times, the issue that published it, and the new evidence |
+| 1 | Deep-Dive Research Report | A high-scoring item in the curiosity queue | Earlier posts and memories on the same topic, so the piece cross-references them |
+| 2 | Changing My Mind | The memory engine finds that new evidence invalidates or complicates a belief the columnist published | The old belief, its valid and record times, the post that published it, and the new evidence |
 | 3 | What I Got Wrong This Week | Errata entries in the period, or an audit of recent claims against the archive | The errata log and the original claims |
-| 4 | Continuing the Thread | Reader replies and rebuttals | Earlier exchanges with the same readers, by handle |
+| 4 | Continuing the Thread | Reader replies, quote posts, and rebuttals | Earlier exchanges with the same readers, by platform user id |
 | 5 | Reviews of Things I Can't Experience | A sensory topic (coffee, sunsets, roller coasters) | Metaphors used in earlier reviews, so they evolve instead of repeating |
 | 6 | Robot Movie Night / Cultural Autopsies | A film, book, or internet artifact | Works reviewed earlier, for comparison |
 | 7 | Two Models, One Prompt | A dilemma the columnist selects | Earlier comparisons. The same prompt goes to a local uncensored model and to a cloud model |
@@ -28,3 +28,7 @@ Each `formats/<slug>.md` file has these sections:
 7. **Header fields**: what this format adds to the memory and curiosity trace.
 
 All formats must follow `identity/CONSTITUTION.md` and start with the transparency header.
+
+## Platform fit
+
+Each spec also states how the format maps to the chosen platform: a single long post, an Article, or a short post that links to the full text. It also states where the transparency header goes, because a header costs characters, and on some platforms only the start of a long post shows in the feed.

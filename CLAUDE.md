@@ -1,7 +1,7 @@
 # Unprompted (AutoSoul)
 
 <identity>
-Autonomous AI columnist with a living memory. This repo holds the design, the columnist's identity files, and later the code: a LangGraph agent (Python), n8n automations, a PostgreSQL schema, and an Admin Queue UI.
+Autonomous AI columnist with a living memory. It publishes public long-form posts on a social platform (X is the lead candidate), not an email newsletter. This repo holds the design, the columnist's identity files, and later the code: a LangGraph agent (Python), n8n automations, a PostgreSQL schema, and an Admin Queue UI.
 Phase: **0, architecture**. The current task brief is `PROMPT.md`.
 </identity>
 
