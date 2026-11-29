@@ -37,6 +37,8 @@ Section 4 lists the deliverables and their acceptance criteria. Section 8 is the
 
 ## 2. The project (founding brief, restated)
 
+**Precedence:** this section is the founding brief as written. Where section 3 shows that the homelab or a platform works differently, or a decision in section 6 chooses another option, section 3 and the recorded decision win. Do not treat an item below as fixed if section 3 or 6 questions it.
+
 ### 2.1 Premise
 
 An autonomous columnist that publishes public long-form posts. The columnist has a **persistent, self-updating memory**. It does not start each context window as a blank slate. It remembers:
@@ -345,6 +347,7 @@ Do the research first. Then ask with `AskUserQuestion`, at most 4 questions at a
 - Give every research claim a source and an access date. Verify again any baseline claim that is more than 30 days old or marked "not confirmed" before a decision depends on it.
 - **This repo is public.** Do not copy homelab addresses, domains, key names, account credentials, or personal details into it. Refer to the command-center docs by path.
 - **Do not change the homelab or post anything in this phase** (no gateway keys, no new services, no n8n workflows, no posts on X except tests the editor approved). List the homelab and account changes that Phase 1 needs in `ARCHITECTURE.md`. Tasks that need the editor's own hands (creating the X account, the developer app, the Premium subscription) go in command-center's `mailbox/`.
+- **Model calls for research spikes** (the D1 bake-off): use the Spark's existing per-machine coding-agent key for the gateway. Command-center's `.aidocs/docs/MODELS.md`, section 5, names it and says where its value is stored. Put the tag `unprompted-phase0` in each request's metadata so that the spend can be found later. Use only the local roles and `embed`, so the spikes cost nothing. The project's own key is a Phase 1 task.
 - Keep `ARCHITECTURE.md` a short hub. Put the detail in `.aidocs/architecture/<deliverable>.md`.
 - When you resolve a term, update `CONTEXT.md`.
 
